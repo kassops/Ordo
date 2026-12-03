@@ -1,0 +1,103 @@
+:root[data-mantine-color-scheme='dark'] {
+  --tf-bg: #16171a;
+  --tf-nav: #101113;
+  --tf-panel: #1b1c20;
+  --tf-column: #1a1b1f;
+  --tf-card: #222329;
+  --tf-border: #26272c;
+  --tf-border-strong: #34353b;
+  --tf-hover: #2a2b30;
+  --tf-muted: #9ca0a8;
+
+  --tf-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --tf-shadow-md: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --tf-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --tf-shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+:root[data-mantine-color-scheme='light'] {
+  --tf-bg: #f5f6f8;
+  --tf-nav: #fbfbfc;
+  --tf-panel: #ffffff;
+  --tf-column: #edeff2;
+  --tf-card: #ffffff;
+  --tf-border: #e6e8eb;
+  --tf-border-strong: #d5d8dc;
+  --tf-hover: #f3f4f6;
+  --tf-muted: #6b7280;
+
+  --tf-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --tf-shadow-md: 0 2px 8px rgba(16, 24, 40, 0.08);
+  --tf-shadow-lg: 0 8px 24px rgba(16, 24, 40, 0.12);
+  --tf-shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: -0.02em;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--tf-border-strong) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--tf-border-strong);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Task card hover elevation */
+.tf-card {
+  transition:
+    background 140ms ease,
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    transform 140ms ease;
+}
+.tf-card:hover {
+  background: var(--tf-hover);
+  border-color: var(--tf-border-strong);
+  box-shadow: var(--tf-shadow-md);
+}
+.tf-card .tf-delete {
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.tf-card:hover .tf-delete {
+  opacity: 1;
+}
+
+/* Elevated surface */
+.tf-panel {
+  box-shadow: var(--tf-shadow-sm), var(--tf-shadow-inset);
+}
+
+/* Accessibility: visible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--mantine-color-blue-5);
+  outline-offset: 2px;
+}
