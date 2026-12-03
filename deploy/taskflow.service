@@ -1,0 +1,16 @@
+[Unit]
+Description=Ordo personal task manager
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ordo
+Group=ordo
+WorkingDirectory=/opt/ordo
+ExecStart=/opt/ordo/taskflow
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
