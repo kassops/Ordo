@@ -1,0 +1,19 @@
+# Rust
+/target
+
+# Environment and secrets
+/.env
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Frontend build output
+/web
+frontend/node_modules/
+frontend/dist/
+
+# Logs and OS files
+*.log
+.DS_Store
